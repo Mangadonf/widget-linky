@@ -23,6 +23,7 @@ Un seul script, `Linky.js`, à coller dans l'app [Scriptable](https://apps.apple
 - [Fonctionnement technique](#fonctionnement-technique)
 - [Tests](#tests)
 - [Limites et pistes](#limites-et-pistes)
+- [Licence](#licence)
 
 ## Ce que montre le widget
 
@@ -234,6 +235,7 @@ flowchart LR
 | --- | --- |
 | `Linky.js` | Le script complet, à coller dans Scriptable |
 | `apercu.png`, `couleurs.png` | Les images de ce README |
+| `LICENSE` | La licence MIT |
 | `tests/simulateur.js` | Une imitation de Scriptable pour Node.js |
 | `tests/tests.js` | Les 63 tests |
 
@@ -264,3 +266,9 @@ La simulation ne remplace pas un essai réel : polices, marges et réveils des w
 ## Crédits
 
 Offres et prix : [Marlboro62 / linky-tic-offres](https://github.com/Marlboro62/linky-tic-offres), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr), filtrés par le script. [Conso API et @bokub/linky](https://github.com/bokub/conso-api), par bokub. [Scriptable](https://scriptable.app), par Simon B. Støvring. Projet personnel, sans lien avec Enedis ni avec les fournisseurs cités.
+
+## Licence
+
+Le code est publié sous [licence MIT](LICENSE) : tu peux l'utiliser, le modifier et le partager librement, à condition de conserver la mention de licence. Il est fourni sans garantie.
+
+Le catalogue des offres n'est pas inclus dans ce dépôt et garde sa propre licence, CC BY 4.0. Les noms des fournisseurs appartiennent à leurs propriétaires.
